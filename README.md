@@ -1,0 +1,2 @@
+# lamti
+Lamti landing page
